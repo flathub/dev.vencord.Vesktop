@@ -48,8 +48,8 @@ modules:
         path: startvesktop
 
       - type: file
-        url: https://github.com/Vencord/Vesktop/releases/download/v1.7.0/dev.vencord.Vesktop.metainfo.xml
-        sha512: fa79198158bbfb403c4e3f67a32a408be835e84a5da012cea128177ee2961f2e4d6de667ecba560aa090c1ac40ca170525355c9652a1e47d0675738d979808fd
+        url: https://github.com/Vencord/Vesktop/releases/download/v1.7.2/dev.vencord.Vesktop.metainfo.xml
+        sha512: 77fa6face4a2d3d60ee0bb5863ed7c572b6d92efcb28ca69e9deaf5b981928adc78e560f378ff7fceb274c6027933172fbb533171ea07ff05ee1fc2a8c448929
         x-checker-data:
           type: json
           url: https://api.github.com/repos/Vencord/Vesktop/releases/latest
@@ -58,18 +58,18 @@ modules:
             | .browser_download_url
 
       - type: file
-        url: https://github.com/Vencord/Vesktop/releases/latest/download/Vesktop-1.7.0.AppImage
+        url: https://github.com/Vencord/Vesktop/releases/latest/download/Vesktop-1.7.2.AppImage
         dest-filename: Vesktop.AppImage
-        sha512: c2603df5aea362be0b794f6e86fa144c5d087c96107552cdc2b40a12597e8aaeb6b3580aef76f601bc7b09c423e2ea186bb047f57f1e46507d0b0bf9798fa55e
+        sha512: a31e54a49d456575b8f0822598b13a5cc64519b0843b32e44db07e12423d0af02bd7547f24a5c73cc8350ab83c35e4c8154f10ca6421f2269b4f92713e055ff8
         only-arches: [x86_64]
         x-checker-data:
           type: electron-updater
           url: https://github.com/Vencord/Vesktop/releases/latest/download/latest-linux.yml
 
       - type: file
-        url: https://github.com/Vencord/Vesktop/releases/latest/download/Vesktop-1.7.0-arm64.AppImage
+        url: https://github.com/Vencord/Vesktop/releases/latest/download/Vesktop-1.7.2-arm64.AppImage
         dest-filename: Vesktop.AppImage
-        sha512: d4840cdbdc4edd19f3ebc06d1b7394d1835b1d8590f7d272d2cab3661989d91904e9009c03f48d1efa17c63dcc0d057786b4ca83bb88da513ffb11c5ed073d7c
+        sha512: 2d421d49fae79db02e489b0347d6ab67eb17ce0d5e621f4a0c7ce8da7cf7f984d24f25124736255fbbef3d238dd0f99ee0aa6069598f866b15da2634fab1b833
         only-arches: [aarch64]
         x-checker-data:
           type: electron-updater
